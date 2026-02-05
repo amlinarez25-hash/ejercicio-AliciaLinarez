@@ -1,0 +1,125 @@
+.icon-lg {
+    font-size: 8mm;
+    color: purple;
+}
+
+#topbar{
+    background-color: #09947d;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#topbar span{
+    color: white;
+    font-weight: bold;
+}
+
+.ml-10 {
+    margin-left: 10px;
+}
+
+#topbar i{
+    color: white;
+}
+
+.ml-5 {
+    margin-left: 5px;
+}
+
+#navbar a{
+    color: black;
+}
+
+#hero{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color:#09947805;
+}
+
+.radio{
+    border-radius: 20px;
+}
+
+.gris{
+    color: gray;
+}
+
+#hero2{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#hero2 i{
+    background-color: rgb(193, 245, 232);
+    color: #09947d;
+    border-radius: 100px;
+    font-size: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 14px;
+    padding-right: 14px;
+    margin-bottom: 20px;
+}
+
+
+.titulos-about{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.numeros{
+    font-size: 60px;
+    color: #09947d;
+    font-weight: lighter;
+}
+
+#about{
+    padding: 80px;
+}
+
+#join{
+    background-color: rgb(233, 249, 245);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+
+.bold{
+    font-weight: bold;
+}
+
+#footer{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background-color: rgba(233, 249, 245, 0.482) ;
+}
+
+
+.botones-iconos {
+    width: 40px;
+    height: 40px;
+    border: 1px;
+    border-radius: 6px;
+    border-style: solid;
+    border-color: rgb(71, 69, 69);
+    padding-bottom: 11px;
+    padding-top: 11px;
+    padding-left: 14px;
+    padding-right: 14px;
+    align-items: center;
+    justify-content: center;
+    color: rgb(71, 69, 69);
+    text-decoration: none;
+    margin-right: 5px;
+    margin-top: 15px;
+
+}
+
+.verde{
+    color: #09947d;
+}
+
+#footer p{
+    color: rgb(71, 69, 69);
+}
